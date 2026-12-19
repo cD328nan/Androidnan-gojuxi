@@ -1,9 +1,3 @@
-<img width="1080" height="2304" alt="1000880762" src="https://github.com/user-attachments/assets/77edd942-ced0-4465-83d4-1927273012eb" />
-<img width="1080" height="2304" alt="1000880761" src="https://github.com/user-attachments/assets/764168eb-365b-4cdd-ba5d-28799214b80c" />
-<img width="1080" height="2300" alt="1000880760" src="https://github.com/user-attachments/assets/0a86d212-9dae-4d64-9adf-c41ac9437abb" />
-<img width="1080" height="2292" alt="1000880759" src="https://github.com/user-attachments/assets/98c2fd13-ab1c-4d12-b1f0-0602a4f95f89" />
-
-
 # NA工具箱
 
 一款纯本地、无广告、零后台联网的 Android 设备信息与系统工具类应用。图标全部由代码手绘的矢量路径构成，界面采用新拟态风格（大圆角、柔和投影），**主题色是整套配色的基准**——换一个颜色，整个应用的背景、卡片、分割线、控件联动变色，文字自动取看得清的颜色。
@@ -108,3 +102,10 @@ SoC 型号与厂商、CPU 核心数、频率区间、GPU、支持的全部 ABI�
 **新增**：全新主题系统（主题色驱动整套配色）、自定义（自动明暗）模式、卡片不透明度滑块、新手绘拾色器（方块 + 色相条 + 色码输入）、壁纸裁剪导入、启动页真实加载与自定义图标、「关于应用」详情页、「问题反馈」入口
 
 **修复**：导入壁纸后闪退（启动即崩）、窄屏主题色圆球被裁点不到、换主题后部分页面不换色、自定义强调色被覆盖失效、状态栏颜色/图标不跟随主题、卡片透明后文字对比度异常、大图导入内存占用过高、安卓 7/8 API 兼容、折线图深色下变黑、设置页滚动位置跳回顶部
+
+
+**本应用图片**：
+<img width="1080" height="2304" alt="1000880762" src="https://github.com/user-attachments/assets/77edd942-ced0-4465-83d4-1927273012eb" />
+<img width="1080" height="2304" alt="1000880761" src="https://github.com/user-attachments/assets/764168eb-365b-4cdd-ba5d-28799214b80c" />
+<img width="1080" height="2300" alt="1000880760" src="https://github.com/user-attachments/assets/0a86d212-9dae-4d64-9adf-c41ac9437abb" />
+<img width="1080" height="2292" alt="1000880759" src="https://github.com/user-attachments/assets/98c2fd13-ab1c-4d12-b1f0-0602a4f95f89" />
