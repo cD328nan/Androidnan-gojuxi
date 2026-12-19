@@ -103,9 +103,12 @@ SoC 型号与厂商、CPU 核心数、频率区间、GPU、支持的全部 ABI�
 
 **修复**：导入壁纸后闪退（启动即崩）、窄屏主题色圆球被裁点不到、换主题后部分页面不换色、自定义强调色被覆盖失效、状态栏颜色/图标不跟随主题、卡片透明后文字对比度异常、大图导入内存占用过高、安卓 7/8 API 兼容、折线图深色下变黑、设置页滚动位置跳回顶部
 
-
+## 应用样貌
 **本应用图片**：
-<img width="1080" height="2304" alt="1000880762" src="https://github.com/user-attachments/assets/77edd942-ced0-4465-83d4-1927273012eb" />
-<img width="1080" height="2304" alt="1000880761" src="https://github.com/user-attachments/assets/764168eb-365b-4cdd-ba5d-28799214b80c" />
-<img width="1080" height="2300" alt="1000880760" src="https://github.com/user-attachments/assets/0a86d212-9dae-4d64-9adf-c41ac9437abb" />
-<img width="1080" height="2292" alt="1000880759" src="https://github.com/user-attachments/assets/98c2fd13-ab1c-4d12-b1f0-0602a4f95f89" />
+
+<img width="1080" height="2304" alt="1000880762" src="https://github.com/user-attachments/assets/52d613b5-d045-46bf-86b8-e7ac6a959afc" />
+<img width="1080" height="2304" alt="1000880761" src="https://github.com/user-attachments/assets/eaf665e2-5b8f-4999-97e4-e0abb45750b5" />
+<img width="1080" height="2300" alt="1000880760" src="https://github.com/user-attachments/assets/552ea13f-aeec-486d-9c49-508cc1251c0e" />
+<img width="1080" height="2292" alt="1000880759" src="https://github.com/user-attachments/assets/05d118fb-719c-4cb4-a979-f934ffb6ef28" />
+<img width="1080" height="2388" alt="1000880763" src="https://github.com/user-attachments/assets/3e963e12-ca2b-4ee1-ba0e-33a0d86ef7f6" />
+
