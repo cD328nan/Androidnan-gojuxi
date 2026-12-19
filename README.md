@@ -105,9 +105,8 @@ SoC 型号与厂商、CPU 核心数、频率区间、GPU、支持的全部 ABI�
 
 ## 应用样貌
 **本应用图片**：
-
-<img width="1080" height="2304" alt="1000880762" src="https://github.com/user-attachments/assets/8010b3c3-b225-457c-8c54-e056e1df48d8" />
-<img width="1080" height="2304" alt="1000880761" src="https://github.com/user-attachments/assets/b67eba35-0e4f-4b71-9ce1-b02a24a7e300" />
-<img width="1080" height="2300" alt="1000880760" src="https://github.com/user-attachments/assets/22312e05-5b6d-4f9a-8583-0f446da9da29" />
-<img width="1080" height="2292" alt="1000880759" src="https://github.com/user-attachments/assets/f8150a33-565c-4421-837f-9cd0cade1b5c" />
-<img width="1080" height="2388" alt="1000880763" src="https://github.com/user-attachments/assets/af3bb685-5d9d-44c5-8118-5b44e372668d" />
+<img width="1080" height="2284" alt="1000880764" src="https://github.com/user-attachments/assets/f5c23fab-a0a3-4682-aefc-6f52250f4a04" />
+<img width="1080" height="2292" alt="1000880759" src="https://github.com/user-attachments/assets/03426e9d-aeb0-45f5-a35a-ff9e4959be9a" />
+<img width="1080" height="2300" alt="1000880760" src="https://github.com/user-attachments/assets/12644e64-da89-4036-92b0-e5e8fca3efca" />
+<img width="1080" height="2304" alt="1000880762" src="https://github.com/user-attachments/assets/da5c3471-943f-45d9-822a-b7d5e08191bd" />
+<img width="1080" height="2304" alt="1000880761" src="https://github.com/user-attachments/assets/591647a9-1e01-4890-9513-c8a428a3e89d" />
